@@ -1,0 +1,15 @@
+{
+  "providers": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-amplifyapplication-dev-a1edb-authRole",
+      "UnauthRoleArn": "arn:aws:iam::512740827132:role/amplify-amplifyapplication-dev-a1edb-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::512740827132:role/amplify-amplifyapplication-dev-a1edb-authRole",
+      "Region": "ap-southeast-1",
+      "DeploymentBucketName": "amplify-amplifyapplication-dev-a1edb-deployment",
+      "UnauthRoleName": "amplify-amplifyapplication-dev-a1edb-unauthRole",
+      "StackName": "amplify-amplifyapplication-dev-a1edb",
+      "StackId": "arn:aws:cloudformation:ap-southeast-1:512740827132:stack/amplify-amplifyapplication-dev-a1edb/c1a76e10-a436-11f0-a9a3-0a73b632e2c3",
+      "AmplifyAppId": "d2dzk2fza8363l"
+    }
+  }
+}
